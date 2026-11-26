@@ -4,16 +4,26 @@
 
 | Fichier | Zone | Format final | Fichier avec fond perdu |
 |---|---|---|---|
-| `maquettes/1_flanc_gauche_100x43cm.png` + `.svg` | Flanc gauche | 100 × 43 cm | 1006 × 436 mm |
-| `maquettes/2_flanc_droit_88x45cm.png` + `.svg` | Flanc droit | 88 × 45 cm | 886 × 456 mm |
-| `maquettes/3_porte_arriere_gauche_65x40cm.png` + `.svg` | Porte arrière gauche | 65 × 40 cm | 656 × 406 mm |
-| `maquettes/4_porte_arriere_droite_30x40cm.png` + `.svg` | Porte arrière droite | 30 × 40 cm | 306 × 406 mm |
-| `qr/QR_WhatsApp_300dpi.png` | QR WhatsApp haute résolution | — | 1782 × 1782 px |
-| `qr/QR_WhatsApp_vectoriel_50mm.svg` | QR WhatsApp vectoriel | — | — |
+| **`maquettes_pdf/1_flanc_gauche_100x43cm.pdf`** | Flanc gauche | 100 × 43 cm | 1006 × 436 mm |
+| **`maquettes_pdf/2_flanc_droit_88x45cm.pdf`** | Flanc droit | 88 × 45 cm | 886 × 456 mm |
+| **`maquettes_pdf/3_porte_arriere_gauche_65x40cm.pdf`** | Porte arrière gauche | 65 × 40 cm | 656 × 406 mm |
+| **`maquettes_pdf/4_porte_arriere_droite_30x40cm.pdf`** | Porte arrière droite | 30 × 40 cm | 306 × 406 mm |
+| `maquettes/*.png` + `.svg` | Maquettes 300 DPI + sources vectorielles | — | idem |
+| `qr/QR_WhatsApp_300dpi.png` | QR WhatsApp haute résolution | — | 1900 × 1900 px |
 | `apercus/0_apercu_ensemble.png` | Planche de contrôle des 4 zones | — | — |
 
-- Les **PNG sont en 300 DPI à l'échelle 1:1**, avec **3 mm de fond perdu intégré** sur les quatre bords.
-- Les **SVG sont la source vectorielle** (textes + QR code) à fournir à l'imprimeur pour qu'il vectorise polices et exporte en PDF CMJN. Polices utilisées : **Fredoka One** (accroche, titres, logo) et **DejaVu Sans** (corps de texte).
+## ⭐ Fichiers à envoyer à l'imprimeur : le dossier `maquettes_pdf/`
+
+Les 4 **PDF vectoriels** sont les fichiers finaux conformes au guide PAO :
+- **100 % vectoriels** (textes vectorisés, QR code vectoriel, aucune image bitmap) : netteté parfaite à n'importe quel agrandissement — au-delà de l'exigence des 300 DPI.
+- **Taille exacte à l'échelle 1:1** avec **3 mm de fond perdu inclus** sur les quatre bords.
+- **Polices intégrées** au PDF (Fredoka One, DejaVu Sans) : pas de substitution de police possible.
+- Couleurs en **RVB** : le service PAO de l'imprimeur effectue la conversion CMJN avec son profil ICC (pratique standard des imprimeurs en ligne — envoyez tels quels, ils valideront ou vous demanderont une conversion s'ils la gèrent différemment).
+
+> ⚠️ Les PDF précédents qui circulaient (images embarquées en ~50 DPI) ne doivent **pas** être utilisés : ils donneraient une impression floue.
+
+- Les **PNG sont en 300 DPI à l'échelle 1:1** (repli si l'imprimeur préfère une image), avec **3 mm de fond perdu intégré**.
+- Les **SVG sont la source vectorielle** de secours.
 - Le QR code a été **régénéré** en haute résolution : il pointe vers `https://wa.me/message/N5IALPFG43I4M1` (votre lien WhatsApp d'origine, paramètre de tracking retiré). **Contrôle qualité effectué : le QR a été scanné avec succès directement sur chacun des fichiers d'impression finaux** (flanc gauche, flanc droit, porte droite). Votre fichier d'origine (200 × 200 px) était insuffisant pour une impression à 15 cm.
 
 ## Conception retenue
