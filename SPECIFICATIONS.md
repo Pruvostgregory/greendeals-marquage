@@ -21,13 +21,13 @@
 **2 plaques distinctes pour les portes arrière** (65 × 40 et 30 × 40) : bords finis par l'imprimeur, pas de décollement, alignement propre malgré l'espace entre les battants.
 
 **Hiérarchie de lecture en 3 secondes :**
-1. Accroche signature « Greg, tu peux juste... » + logo GreenDeals
+1. Logo GreenDeals + greendeals.fr
 2. Les 3 piliers : Végétaux à prix négociés • Création de jardins • Entretien d'espaces verts
 3. Contact : téléphone + QR + réseaux
 
 **Répartition :**
-- **Flanc gauche (100 × 43)** et **flanc droit (88 × 45)** : accroche manuscrite dynamique en haut à gauche, logo + greendeals.fr en haut à droite, 3 piliers avec icônes au centre, bandeau vert en bas avec téléphone, réseaux sociaux et QR « Scannez les pépites de Greg » (QR ≈ 6,4 cm + zone blanche).
-- **Porte arrière gauche (65 × 40)** : accroche complète « Greg, tu peux juste me trouver une pépite pour mon jardin ? », logo, bandeau des 3 activités, téléphone en très grand.
+- **Flanc gauche (100 × 43)** et **flanc droit (88 × 45)** : logo + greendeals.fr en haut à droite, 3 piliers avec icônes en gros au centre, bandeau vert en bas avec téléphone en très grand et QR « Scannez les pépites de Greg » (QR ≈ 6,4 cm + zone blanche).
+- **Porte arrière gauche (65 × 40)** : logo centré, bandeau des 3 activités, téléphone en très grand.
 - **Porte arrière droite (30 × 40)** : bloc contact « Voir mes réalisations & arrivages » sur fond vert foncé, QR **14,6 cm** (scannable à plusieurs mètres), @greendeals + réseaux + téléphone.
 
 ## Spécifications Fac Imprimeur (guide PAO)
