@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GreenDeals - source vectorielle. Polices a installer/vectoriser : Fredoka One, DejaVu Sans. Couleurs a convertir en CMJN par le prepresse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="886.0mm" height="456.0mm" viewBox="0 0 886.0 456.0">
+<rect width="886.0" height="456.0" fill="#FFFFFF"/>
+<rect x="0" y="367.0" width="886.0" height="89.0" fill="#1B5C33"/>
+<polygon points="0.0,367.3 22.0,367.1 44.0,366.9 66.0,366.7 88.0,366.5 110.0,366.2 132.0,366.0 154.0,365.8 176.0,365.6 198.0,365.4 220.0,365.2 242.0,365.0 264.0,364.8 286.0,364.6 308.0,364.6 330.0,364.9 352.0,365.1 374.0,365.3 396.0,365.5 418.0,365.7 440.0,365.9 462.0,366.1 484.0,366.3 506.0,366.5 528.0,366.7 550.0,366.9 572.0,367.2 594.0,367.2 616.0,367.0 638.0,366.8 660.0,366.6 682.0,366.4 704.0,366.2 726.0,366.0 748.0,365.8 770.0,365.6 792.0,365.3 814.0,365.1 836.0,364.9 858.0,364.7 880.0,364.5 880.0,373.5 0,373.5" fill="#8DC55C" opacity="0.85"/>
+<text x="25.0" y="65.0" font-family="Fredoka One" font-size="56" fill="#1B5C33">Greg, tu peux juste...</text>
+<text x="26.0" y="105.0" font-family="DejaVu Sans" font-weight="bold" font-style="italic" font-size="21" fill="#1D1D1B">...votre jardin, sans prise de tête !</text>
+<path d="M 611.5,26.6 L 609.6,27.1 L 607.8,27.6 L 606.0,28.2 L 604.3,28.8 L 602.7,29.5 L 601.1,30.3 L 599.7,31.2 L 598.3,32.1 L 597.0,33.1 L 595.8,34.1 L 594.7,35.2 L 593.6,36.4 L 592.6,37.7 L 591.7,39.0 L 590.9,40.4 L 590.1,41.8 L 589.5,43.3 L 588.9,44.9 L 588.4,46.5 L 588.0,48.3 L 587.6,50.0 L 587.4,51.9 L 587.2,53.8 L 587.1,55.8 L 587.1,55.8 L 589.0,55.3 L 590.8,54.8 L 592.6,54.2 L 594.3,53.6 L 595.9,52.9 L 597.5,52.1 L 598.9,51.2 L 600.3,50.3 L 601.6,49.3 L 602.8,48.3 L 603.9,47.2 L 605.0,46.0 L 606.0,44.7 L 606.9,43.4 L 607.7,42.0 L 608.5,40.6 L 609.1,39.1 L 609.7,37.5 L 610.2,35.9 L 610.6,34.1 L 611.0,32.4 L 611.2,30.5 L 611.4,28.6 L 611.5,26.6 Z" fill="#1B5C33"/><path d="M 615.2,51.7 L 614.7,50.7 L 614.1,49.8 L 613.6,49.0 L 613.0,48.2 L 612.4,47.4 L 611.8,46.7 L 611.1,46.0 L 610.5,45.4 L 609.8,44.9 L 609.0,44.4 L 608.3,44.0 L 607.5,43.6 L 606.7,43.2 L 605.9,42.9 L 605.1,42.7 L 604.2,42.5 L 603.3,42.4 L 602.4,42.3 L 601.5,42.3 L 600.5,42.3 L 599.5,42.4 L 598.5,42.5 L 597.5,42.7 L 596.4,42.9 L 596.4,42.9 L 596.9,43.9 L 597.4,44.8 L 598.0,45.7 L 598.6,46.5 L 599.2,47.2 L 599.8,47.9 L 600.4,48.6 L 601.1,49.2 L 601.8,49.7 L 602.5,50.2 L 603.3,50.7 L 604.0,51.1 L 604.8,51.4 L 605.6,51.7 L 606.5,51.9 L 607.4,52.1 L 608.2,52.2 L 609.2,52.3 L 610.1,52.3 L 611.1,52.3 L 612.0,52.2 L 613.1,52.1 L 614.1,51.9 L 615.2,51.7 Z" fill="#EB780F"/><text x="625.4" y="55.6" font-family="Fredoka One" font-size="36.0" fill="#1B5C33">Green</text><text x="756.8" y="55.6" font-family="Fredoka One" font-size="36.0" fill="#EB780F">Deals</text>
+<text x="863.0" y="89.0" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#228B43" text-anchor="end">greendeals.fr</text>
+<circle cx="37.0" cy="150.7" r="18.5" fill="#8DC55C"/>
+<text x="69.0" y="148.7" font-family="DejaVu Sans" font-weight="bold" font-size="23.5" fill="#1D1D1B">VÉGÉTAUX À PRIX NÉGOCIÉS</text>
+<text x="69.0" y="167.7" font-family="DejaVu Sans" font-size="16" fill="#5A605A">recherche &amp; vente de pépites vertes</text>
+<circle cx="37.0" cy="234.0" r="18.5" fill="#8DC55C"/>
+<text x="69.0" y="232.0" font-family="DejaVu Sans" font-weight="bold" font-size="23.5" fill="#1D1D1B">CRÉATION DE JARDINS</text>
+<text x="69.0" y="251.0" font-family="DejaVu Sans" font-size="16" fill="#5A605A">aménagement sur mesure, effet « waouh »</text>
+<circle cx="37.0" cy="317.3" r="18.5" fill="#8DC55C"/>
+<text x="69.0" y="315.3" font-family="DejaVu Sans" font-weight="bold" font-size="23.5" fill="#1D1D1B">ENTRETIEN D'ESPACES VERTS</text>
+<text x="69.0" y="334.3" font-family="DejaVu Sans" font-size="16" fill="#5A605A">formules d'entretien régulières</text>
+<text x="25.0" y="401.0" font-family="DejaVu Sans" font-weight="bold" font-size="37" fill="#FFFFFF">07 44 85 84 80</text>
+<text x="26.0" y="439.0" font-family="DejaVu Sans" font-size="17" fill="#D7E8DA">Instagram • Facebook • TikTok   —   nos réalisations en vidéo</text>
+<text x="831.0" y="387.0" font-family="Fredoka One" font-size="20" fill="#FFFFFF" text-anchor="middle">Scannez les pépites de Greg</text>
+<text x="831.0" y="447.0" font-family="DejaVu Sans" font-size="14.5" fill="#D7E8DA" text-anchor="middle">Devis rapide sur WhatsApp</text>
+<rect x="794.5" y="370.5" width="73.0" height="73.0" rx="3.2" fill="#FFFFFF"/><g transform="translate(799.0,375.0) scale(1.5610)"><path d="qr-path" fill="#000000"/></g>
+</svg>

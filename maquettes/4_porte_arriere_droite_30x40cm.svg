@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GreenDeals - source vectorielle. Polices a installer/vectoriser : Fredoka One, DejaVu Sans. Couleurs a convertir en CMJN par le prepresse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="306.0mm" height="406.0mm" viewBox="0 0 306.0 406.0">
+<rect width="306.0" height="406.0" fill="#FFFFFF"/>
+<rect width="306.0" height="406.0" fill="#1B5C33"/>
+<text x="153.0" y="43.0" font-family="Fredoka One" font-size="27" fill="#FFFFFF" text-anchor="middle">Voir mes réalisations</text>
+<text x="153.0" y="75.0" font-family="Fredoka One" font-size="27" fill="#8DC55C" text-anchor="middle">&amp; arrivages</text>
+<text x="153.0" y="125.0" font-family="DejaVu Sans" font-weight="bold" font-style="italic" font-size="18" fill="#FFFFFF" text-anchor="middle">Scannez-moi</text>
+<rect x="69.8" y="111.8" width="166.4" height="166.4" rx="7.3" fill="#FFFFFF"/><g transform="translate(80.0,122.0) scale(3.5610)"><path d="qr-path" fill="#000000"/></g>
+<text x="153.0" y="325.0" font-family="DejaVu Sans" font-weight="bold" font-size="25" fill="#FFFFFF" text-anchor="middle">@greendeals</text>
+<text x="153.0" y="355.0" font-family="DejaVu Sans" font-size="15" fill="#D7E8DA" text-anchor="middle">WhatsApp • Instagram • Facebook</text>
+<text x="153.0" y="387.0" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#8DC55C" text-anchor="middle">07 44 85 84 80</text>
+</svg>
