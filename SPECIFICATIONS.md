@@ -14,7 +14,7 @@
 
 - Les **PNG sont en 300 DPI à l'échelle 1:1**, avec **3 mm de fond perdu intégré** sur les quatre bords.
 - Les **SVG sont la source vectorielle** (textes + QR code) à fournir à l'imprimeur pour qu'il vectorise polices et exporte en PDF CMJN. Polices utilisées : **Fredoka One** (accroche, titres, logo) et **DejaVu Sans** (corps de texte).
-- Le QR code a été **régénéré** en haute résolution : il pointe vers `https://wa.me/message/N5IALPFG43I4M1` (votre lien WhatsApp d'origine, paramètre de tracking retiré). Il a été **testé et se scanne correctement**. Votre fichier d'origine (200 × 200 px) était insuffisant pour une impression à 15 cm.
+- Le QR code a été **régénéré** en haute résolution : il pointe vers `https://wa.me/message/N5IALPFG43I4M1` (votre lien WhatsApp d'origine, paramètre de tracking retiré). **Contrôle qualité effectué : le QR a été scanné avec succès directement sur chacun des fichiers d'impression finaux** (flanc gauche, flanc droit, porte droite). Votre fichier d'origine (200 × 200 px) était insuffisant pour une impression à 15 cm.
 
 ## Conception retenue
 
@@ -26,9 +26,9 @@
 3. Contact : téléphone + QR + réseaux
 
 **Répartition :**
-- **Flanc gauche (100 × 43)** et **flanc droit (88 × 45)** : logo + greendeals.fr en haut à droite, 3 piliers avec icônes en gros au centre, bandeau vert en bas avec téléphone en très grand et QR « Scannez les pépites de Greg » (QR ≈ 6,4 cm + zone blanche).
-- **Porte arrière gauche (65 × 40)** : logo centré, bandeau des 3 activités, téléphone en très grand.
-- **Porte arrière droite (30 × 40)** : bloc contact « Voir mes réalisations & arrivages » sur fond vert foncé, QR **14,6 cm** (scannable à plusieurs mètres), @greendeals + réseaux + téléphone.
+- **Flanc gauche (100 × 43)** et **flanc droit (88 × 45)** : logo + greendeals.fr en haut à droite, 3 piliers avec icônes en gros au centre, décor palmiers en arrière-plan (ton sur ton, jamais sur les textes), bandeau vert en bas avec téléphone en très grand et **QR 8 cm** dans un cadre blanc arrondi (aucun texte autour).
+- **Porte arrière gauche (65 × 40)** : logo centré, bandeau des 3 activités, téléphone en très grand, palmiers décoratifs en arrière-plan.
+- **Porte arrière droite (30 × 40)** : bloc contact « Voir mes réalisations & arrivages » sur fond vert foncé, **QR 16 cm** (scannable à plusieurs mètres), @greendeals + réseaux + téléphone.
 
 ## Spécifications Fac Imprimeur (guide PAO)
 
